@@ -1,1 +1,78 @@
+# Reunion du 20 janv
 
+## L'activité
+
+L'équipe Manrina est composée 6 membres qui se répartissent les rôles de préparation de commandes, gestion des fournisseurs, support technique et commercialisation. 
+
+L'activité est centrée sur la livraison de paniers et l'organisation de marchés hebdomadaires. Les producteurs sont sélectionnés par l'équipe Manrina pour répondre à certains critères.
+
+## Présentation des outils Manrina par Enzo
+
+La plateforme est une combinaison de Airtable, Sumup, Stripe et d'une extension Chrome.
+Le catalogue produit est enregistré dans Sumup, les commandes sont enregistrées dans Airtable, les paiement passent par Stripe,  et l'extension Chrome sert à automatiser.
+C'est Airtable qui joue le rôle de back-office.
+
+Par le passé, une application mobile et un BO custom ont été développés mais pas à 100% du scope, avant d'être abandonnés.
+
+## Process "livraison de paniers"
+
+Le visiteur se connecte au site.
+Il consulte une liste de produits qui n'est pas figée. Elle dépend de l'approvisonnement convenu avec les producteurs dans la semaine.
+Il remplit son panier.
+
+Le client n'a pas de compte, c'est un héritage du tunnel de la plateforme Sumup. 
+La commande est enregistrée dans Airtable.
+En général, le client passe commande entre vendredi et mardi, pour une livraison le vendredi qui suit.
+
+L'équipe doit faire un contrôle des commandes afin de s'assurer de pouvoir les satisfaire.
+Une fonction "Imprimer" sort une version consolidée des commandes, mais il n'y a pas de vue par producteur, ni par panier.
+Le bon de commande permet d'avoir le détail de la commande avant préparation.
+
+Objectif: commander les bonnes quantités de chaque produit auprès de chaque producteur. Les producteurs échangent avec l'équipe en utilisant Whatsapp.
+Si une commande ne peut pas être satisfaite, l'équipe doit générer un avoir. Opération manuelle et assez fastidieuse.
+
+Le jeudi, l'équipe récupère les produits afin de préparer les commandes.
+
+
+On indique sur le bdc quels produits ont  besoin de glacière
+
+1 tournée par semaine
+
+Distinguer les paniers livrés / pas livrés
+
+Gestion de la comission. Comment faire ?
+
+Fonctionne en achat/revente. ON n'a pas l'état des factures qui n'ont pas été payées.
+PArfois manrina fait les factures pour les producteurs.
+le producteur facture à manrina ce que le manrina vend au client.
+
+Commment ajouter les produits sans passer par Sumup ? Il héberge le catalogue.
+
+Tableau des produits qui seront dispos pour la prochaine tournée. Une fois rempli, on synchronise l'app pour que le user voit ce qu'il y a à commander
+
+
+Les marchés
+1 fois par semaine 7h 14h
+Populaire
+
+Animé avec ateliers, conférences
+géré sur whatsapp
+Pour entrer dans le wh, appel puis formu airtable pour qu'il puisse entrer dans la liste.
+Pour chaque marché, l'exposant répond oui au sondage pour être enregistré. A la fin du marché, on calcule CA et comissione
+
+On aimerait savoir quels produits seront vendus sur le prochain marché.
+
+Découpler le producteur et le produit. Le producteur serait un fournisseur.
+
+Un système de caisse pour gagner du temps => banane , 0,8kg => 0,90€ ajouter au panier
+
+piste de la restau collective:
+- transformation très reglementée
+- appels d'offres. Les producteurs ne répondent pas. besoin d'un médiateur.
+
+Ancienne app => dev ad hoc.
+
+
+ 
+700€ par exposant
+ont un revenu grace aux marchés.
