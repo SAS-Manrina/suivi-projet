@@ -2,9 +2,10 @@
 
 ## L'activité
 
-L'équipe Manrina est composée 6 membres qui se répartissent les rôles de préparation de commandes, gestion des fournisseurs, support technique et commercialisation. 
+L'équipe Manrina est composée 6 membres qui se répartissent les rôles de préparation de commandes, gestion des fournisseurs, support technique et marketing. 
 
-L'activité est centrée sur la livraison de paniers et l'organisation de marchés hebdomadaires. Les producteurs sont sélectionnés par l'équipe Manrina pour répondre à certains critères.
+L'activité est centrée sur la livraison de paniers et l'organisation de marchés hebdomadaires. Les producteurs et exposants sont sélectionnés par l'équipe Manrina pour répondre à certains critères.
+
 
 ## Présentation des outils Manrina par Enzo
 
@@ -14,65 +15,52 @@ C'est Airtable qui joue le rôle de back-office.
 
 Par le passé, une application mobile et un BO custom ont été développés mais pas à 100% du scope, avant d'être abandonnés.
 
+
 ## Process "livraison de paniers"
 
-Le visiteur se connecte au site.
-Il consulte une liste de produits qui n'est pas figée. Elle dépend de l'approvisonnement convenu avec les producteurs dans la semaine.
-Il remplit son panier.
+Le visiteur se connecte au site app.manrina.fr
 
-Le client n'a pas de compte, c'est un héritage du tunnel de la plateforme Sumup. 
-La commande est enregistrée dans Airtable.
-En général, le client passe commande entre vendredi et mardi, pour une livraison le vendredi qui suit.
+Il consulte une liste de produits qui n'est pas figée. Elle dépend de l'approvisonnement convenu avec les producteurs dans la semaine.
+Côté admin, un tableau Airtable liste les produits qui seront dispos pour la prochaine tournée. Une fois rempli, on synchronise l'app pour que le user puisse consulter le catalogue de la semaine.
+
+L'utilisateur remplit son panier. Il n'a pas de compte client, c'est un héritage du tunnel de la plateforme Sumup. 
+
+La commande est enregistrée dans Airtable. En général, le client passe commande entre vendredi et mardi, pour une livraison le vendredi qui suit.
 
 L'équipe doit faire un contrôle des commandes afin de s'assurer de pouvoir les satisfaire.
 Une fonction "Imprimer" sort une version consolidée des commandes, mais il n'y a pas de vue par producteur, ni par panier.
 Le bon de commande permet d'avoir le détail de la commande avant préparation.
 
 Objectif: commander les bonnes quantités de chaque produit auprès de chaque producteur. Les producteurs échangent avec l'équipe en utilisant Whatsapp.
-Si une commande ne peut pas être satisfaite, l'équipe doit générer un avoir. Opération manuelle et assez fastidieuse.
+Si une commande ne peut pas être satisfaite, l'équipe doit générer un avoir (opération manuelle et assez fastidieuse).
 
 Le jeudi, l'équipe récupère les produits afin de préparer les commandes.
 
+Certains produits frais ont besoin d'un conditionnement particulier, par exemple on indique sur le bon de commande quels produits devront être transportés dans une glacière.
 
-On indique sur le bdc quels produits ont  besoin de glacière
+Pour faire le suivi depuis Airtable, l'équipe filtre les paniers livrés / non-livrés.
 
-1 tournée par semaine
+Manrina doit percevoir une comission sur les ventes, mais cela n'est pas géré automatiquement pour l'instant. Ils fonctionnent en achat/revente: le producteur facture à Manrina ce que le Manrina vend au client.
 
-Distinguer les paniers livrés / pas livrés
+Les pain-points: 
+- trop d'interventions manuelles
+- le suivi des opérations est difficile
 
-Gestion de la comission. Comment faire ?
+## Marchés hebdomadaires
 
-Fonctionne en achat/revente. ON n'a pas l'état des factures qui n'ont pas été payées.
-PArfois manrina fait les factures pour les producteurs.
-le producteur facture à manrina ce que le manrina vend au client.
+Les marchés se tiennent le samedi de 7h à 14h. Il peuvent être animés avec des ateliers et des conférences.
+L'organisation est gérée dans un groupe Whatsapp.
+L'accès au groupe est géré de façon manuelle. Un nouvel exposant doit prendre contact avec l'équipe Manrina, puis remplir un formulaire Airtable.
+Pour chaque marché hebdo, l'exposant va répondre "oui" au sondage de présence pour être enregistré. A la fin du marché, on calcule le CA et les comissions à percevoir.
+Il est difficile de communiquer avec précision quels produits seront vendus sur le prochain marché.
+Les marchés sont une importante source de revenus pour Manrina.
 
-Commment ajouter les produits sans passer par Sumup ? Il héberge le catalogue.
+Les pain-points: 
+- comptabilité
+- pas de système de caisse
+- connaissance des outils concentrée sur Enzo.
 
-Tableau des produits qui seront dispos pour la prochaine tournée. Une fois rempli, on synchronise l'app pour que le user voit ce qu'il y a à commander
+# Restauration collective
 
-
-Les marchés
-1 fois par semaine 7h 14h
-Populaire
-
-Animé avec ateliers, conférences
-géré sur whatsapp
-Pour entrer dans le wh, appel puis formu airtable pour qu'il puisse entrer dans la liste.
-Pour chaque marché, l'exposant répond oui au sondage pour être enregistré. A la fin du marché, on calcule CA et comissione
-
-On aimerait savoir quels produits seront vendus sur le prochain marché.
-
-Découpler le producteur et le produit. Le producteur serait un fournisseur.
-
-Un système de caisse pour gagner du temps => banane , 0,8kg => 0,90€ ajouter au panier
-
-piste de la restau collective:
-- transformation très reglementée
-- appels d'offres. Les producteurs ne répondent pas. besoin d'un médiateur.
-
-Ancienne app => dev ad hoc.
-
-
- 
-700€ par exposant
-ont un revenu grace aux marchés.
+Une collaboration débute entre Manrina et les cantines, mais il y a des obstacles règlementaires.
+C'est une piste intéressante car ils ont des besoins récurrents
